@@ -40,3 +40,10 @@ Python, SQL, R, Pandas, Power BI, Tableau, Excel, Apache Airflow, Apache Spark, 
 
 - **MSc Data Science**, University of East London — expected May 2027
 - **BSc Computer Science**, Jagurthi Degree & PG College, Osmania University, Hyderabad — 2021, CGPA 8.46/10
+
+
+## Spatial Data Analysis (DS7002)
+
+- [u3245121_DS7002_CW1_resit.docx](DS7002-spatial-data-analysis/u3245121_DS7002_CW1_resit.docx) — DS7002 CW1 Portfolio of Practical Exercises (SpatiaLite SQL, QGIS, GeoDa, Moran's I, spatial regression on London data).
+- [u3245121_DS7002_CW2_resit.docx](DS7002-spatial-data-analysis/u3245121_DS7002_CW2_resit.docx) — DS7002 CW2 Critical Review: Spatial Techniques for Analysing Crime Patterns in London.
+- [DS7002_spatial_queries.sql](DS7002-spatial-data-analysis/DS7002_spatial_queries.sql) — SpatiaLite SQL queries extracted from CW1.
