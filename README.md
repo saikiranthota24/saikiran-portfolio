@@ -11,12 +11,6 @@ Currently on a Student visa in the UK, seeking Skilled Worker sponsorship, open 
 ### 1. Predictive Maintenance — APS Failure Prediction in Scania Trucks
 MSc project using R, SMOTE, Logistic Regression, SVM and Random Forest. Random Forest was the strongest model.
 
-### 2. Spatial Data Analysis — London Geospatial Data
-Spatial data analysis using GeoPackage and OS Open Roads.
-
-### 3. DS7001 Data Ecology — Coursework in progress
-'Public Data, Private Profit? Government's Role in Opening National Datasets to AI Developers' (National Data Library).
-
 ## Research Presentation
 
 ### Oxford vs Cambridge Tech Clusters
@@ -40,10 +34,3 @@ Python, SQL, R, Pandas, Power BI, Tableau, Excel, Apache Airflow, Apache Spark, 
 
 - **MSc Data Science**, University of East London — expected May 2027
 - **BSc Computer Science**, Jagurthi Degree & PG College, Osmania University, Hyderabad — 2021, CGPA 8.46/10
-
-
-## Spatial Data Analysis (DS7002)
-
-- [DS7002-CW1-Portfolio-of-Practical-Exercises-Resit.docx](DS7002-spatial-data-analysis/DS7002-CW1-Portfolio-of-Practical-Exercises-Resit.docx) — DS7002 CW1 Portfolio of Practical Exercises (SpatiaLite SQL, QGIS, GeoDa, Moran's I, spatial regression on London data).
-- [DS7002-CW2-Critical-Review-Crime-Patterns-Resit.docx](DS7002-spatial-data-analysis/DS7002-CW2-Critical-Review-Crime-Patterns-Resit.docx) — DS7002 CW2 Critical Review: Spatial Techniques for Analysing Crime Patterns in London.
-- [DS7002_spatial_queries.sql](DS7002-spatial-data-analysis/DS7002_spatial_queries.sql) — SpatiaLite SQL queries extracted from CW1.
