@@ -44,6 +44,6 @@ Python, SQL, R, Pandas, Power BI, Tableau, Excel, Apache Airflow, Apache Spark, 
 
 ## Spatial Data Analysis (DS7002)
 
-- [u3245121_DS7002_CW1_resit.docx](DS7002-spatial-data-analysis/u3245121_DS7002_CW1_resit.docx) — DS7002 CW1 Portfolio of Practical Exercises (SpatiaLite SQL, QGIS, GeoDa, Moran's I, spatial regression on London data).
-- [u3245121_DS7002_CW2_resit.docx](DS7002-spatial-data-analysis/u3245121_DS7002_CW2_resit.docx) — DS7002 CW2 Critical Review: Spatial Techniques for Analysing Crime Patterns in London.
+- [DS7002-CW1-Portfolio-of-Practical-Exercises-Resit.docx](DS7002-spatial-data-analysis/DS7002-CW1-Portfolio-of-Practical-Exercises-Resit.docx) — DS7002 CW1 Portfolio of Practical Exercises (SpatiaLite SQL, QGIS, GeoDa, Moran's I, spatial regression on London data).
+- [DS7002-CW2-Critical-Review-Crime-Patterns-Resit.docx](DS7002-spatial-data-analysis/DS7002-CW2-Critical-Review-Crime-Patterns-Resit.docx) — DS7002 CW2 Critical Review: Spatial Techniques for Analysing Crime Patterns in London.
 - [DS7002_spatial_queries.sql](DS7002-spatial-data-analysis/DS7002_spatial_queries.sql) — SpatiaLite SQL queries extracted from CW1.
